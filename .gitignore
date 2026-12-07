@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# your own vault lives outside this repo; never commit it here
+vault/
