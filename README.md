@@ -117,7 +117,7 @@ python3 -m memory_hooks.link_days
 python3 -m pytest
 ```
 
-Python 3.9+, standard library only (pytest for the tests).
+Python 3.10+, standard library only (pytest for the tests).
 
 ## License
 
